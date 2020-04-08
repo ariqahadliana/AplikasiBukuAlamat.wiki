@@ -1,0 +1,29 @@
+Membuat project baru Angular dilakukan menggunakan command line (cmd) NodeJs. Jika menggunakan Windows perintahnya berikut:
+ng new buku-alamat
+Dari perintah tersebut akan menghasilkan output:
+Would you like to add Angular routing? (y/N).
+Maka  ketik y untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman.
+
+![01](https://user-images.githubusercontent.com/62318676/78795261-02364380-79df-11ea-9267-e0463d0f9307.png) 
+
+![02](https://user-images.githubusercontent.com/62318676/78795267-04000700-79df-11ea-81a9-c49179f1ac89.png)
+
+Perintah ng new buku-alamat akan menghasilkan folder baru bernama buku-alamat.
+
+ 
+
+Kemudian buka cmd baru, lalu masuk ke dalam folder yang sudah kita buat tadi dengan menuliskan perintah cd alamat-buku , Setelah terminal masuk kedalam folder aplikasi Angular tulislah perintah ng serve seperti pada gambar berikut:
+ 
+Setelah terminal masuk kedalam folder aplikasi Angular tulislah perintah ng serve seperti pada gambar berikut:
+ 
+Berikut outputnya :
+<img width="394" alt="03" src="https://user-images.githubusercontent.com/62318676/78795272-04989d80-79df-11ea-8e97-7ed99bade12e.PNG">
+
+
+Kemudian, memasang template untuk mengintegrasikan MD kedalam project Angular tulis perintah berikut ini:
+ng add @angular/material
+![04](https://user-images.githubusercontent.com/62318676/78795247-fcd8f900-79de-11ea-9de8-71e7387353b9.png)
+
+
+kemudian pilih sesuai dengan yang kita inginkan
+
