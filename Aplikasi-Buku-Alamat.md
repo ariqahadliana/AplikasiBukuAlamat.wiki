@@ -1,29 +1,35 @@
 Membuat project baru Angular dilakukan menggunakan command line (cmd) NodeJs. Jika menggunakan Windows perintahnya berikut:
-ng new buku-alamat
+* ng new buku-alamat
+
+***
 Dari perintah tersebut akan menghasilkan output:
-Would you like to add Angular routing? (y/N).
+* Would you like to add Angular routing? (y/N).
 Maka  ketik y untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman.
 
 ![01](https://user-images.githubusercontent.com/62318676/78795261-02364380-79df-11ea-9267-e0463d0f9307.png) 
 
 ![02](https://user-images.githubusercontent.com/62318676/78795267-04000700-79df-11ea-81a9-c49179f1ac89.png)
 
-Perintah ng new buku-alamat akan menghasilkan folder baru bernama buku-alamat.
-
+Perintah ng new buku-alamat akan menghasilkan folder baru bernama **buku-alamat**.
+<img width="394" alt="03" src="https://user-images.githubusercontent.com/62318676/78795272-04989d80-79df-11ea-8e97-7ed99bade12e.PNG">
  
+
+***
 
 Kemudian buka cmd baru, lalu masuk ke dalam folder yang sudah kita buat tadi dengan menuliskan perintah cd alamat-buku , Setelah terminal masuk kedalam folder aplikasi Angular tulislah perintah ng serve seperti pada gambar berikut:
  
 Setelah terminal masuk kedalam folder aplikasi Angular tulislah perintah ng serve seperti pada gambar berikut:
+![04](https://user-images.githubusercontent.com/62318676/78795247-fcd8f900-79de-11ea-9de8-71e7387353b9.png)
  
 Berikut outputnya :
-<img width="394" alt="03" src="https://user-images.githubusercontent.com/62318676/78795272-04989d80-79df-11ea-8e97-7ed99bade12e.PNG">
 
+<img width="535" alt="isi folder" src="https://user-images.githubusercontent.com/62318676/78795258-019dad00-79df-11ea-91d5-a7a4f5063f66.PNG">
+
+***
 
 Kemudian, memasang template untuk mengintegrasikan MD kedalam project Angular tulis perintah berikut ini:
-ng add @angular/material
-![04](https://user-images.githubusercontent.com/62318676/78795247-fcd8f900-79de-11ea-9de8-71e7387353b9.png)
-
+* ng add @angular/material
 
 kemudian pilih sesuai dengan yang kita inginkan
-
+![06](https://user-images.githubusercontent.com/62318676/78795254-006c8000-79df-11ea-9742-6bd4a3ef058d.png)
+***
