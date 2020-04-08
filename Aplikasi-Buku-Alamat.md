@@ -17,9 +17,10 @@ Perintah ng new buku-alamat akan menghasilkan folder baru bernama **buku-alamat*
 ***
 
 Kemudian buka cmd baru, lalu masuk ke dalam folder yang sudah kita buat tadi dengan menuliskan perintah cd alamat-buku , Setelah terminal masuk kedalam folder aplikasi Angular tulislah perintah ng serve seperti pada gambar berikut:
- 
-Setelah terminal masuk kedalam folder aplikasi Angular tulislah perintah ng serve seperti pada gambar berikut:
 ![04](https://user-images.githubusercontent.com/62318676/78795247-fcd8f900-79de-11ea-9de8-71e7387353b9.png)
+
+Setelah terminal masuk kedalam folder aplikasi Angular tulislah perintah ng serve seperti pada gambar berikut:
+![05](https://user-images.githubusercontent.com/62318676/78796844-17ac6d00-79e1-11ea-98b9-59c48a44c38f.png)
  
 Berikut outputnya :
 
