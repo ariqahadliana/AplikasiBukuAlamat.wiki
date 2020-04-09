@@ -42,4 +42,5 @@ Material desain dapat diakses melalui http://material.angular.io. Untuk menginte
 <img width="313" alt="07" src="https://user-images.githubusercontent.com/62318676/78869504-e4b0ba80-7a6e-11ea-90f9-6d6caf142a45.PNG">
 
 MD memberikan 4 pilihan tema yang dapat kita pilih. Selain pilihan tema, MD juga menyediakan pilihan untuk memasukkan library untuk animasi.
+
 <img width="341" alt="08" src="https://user-images.githubusercontent.com/62318676/78869506-e5e1e780-7a6e-11ea-95b4-04f9627615a7.PNG">
