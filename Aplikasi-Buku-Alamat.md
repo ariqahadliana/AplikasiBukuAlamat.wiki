@@ -12,6 +12,18 @@ Maka  ketik y untuk membuat Angular Routing yang berfungsi untuk mengatur naviga
 
 Perintah ng new buku-alamat akan menghasilkan folder baru bernama **buku-alamat**.
 <img width="394" alt="03" src="https://user-images.githubusercontent.com/62318676/78795272-04989d80-79df-11ea-8e97-7ed99bade12e.PNG">
+
+Menerapkan Template dalam Aplikasi
+
+**Memasang beberapa komponen UI kedalam aplikasi**
+
+Memasukkan modul komponen Material Desain kedalam modul app.module.ts. Buka file app.module.ts dan import modul maerial desain seperti pada kode program berikut:
+
+<img width="529" alt="09" src="https://user-images.githubusercontent.com/62318676/78869508-e67a7e00-7a6e-11ea-9e7d-b42ce09043de.PNG">
+
+Memasukkan komponen desain pada app.component.html :
+<img width="331" alt="10" src="https://user-images.githubusercontent.com/62318676/78869509-e7abab00-7a6e-11ea-976a-5e1d4f50c9ff.PNG">
+
  
 
 ***
