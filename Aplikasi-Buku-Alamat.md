@@ -138,5 +138,11 @@ Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu me
 <img width="467" alt="24" src="https://user-images.githubusercontent.com/62318676/78903088-dd0c0880-7aa4-11ea-8209-16a9ee668f28.PNG">
 
 Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut:
+<img width="335" alt="25" src="https://user-images.githubusercontent.com/62318676/78903054-d4b3cd80-7aa4-11ea-9a49-07362c5298cc.PNG">
+<img width="556" alt="25b" src="https://user-images.githubusercontent.com/62318676/78903059-d67d9100-7aa4-11ea-945c-b4d67f51380e.PNG">
+
 Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
-Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar
+<img width="537" alt="26" src="https://user-images.githubusercontent.com/62318676/78903061-d7162780-7aa4-11ea-9c6e-c01bb72c053a.PNG">
+
+Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar:
+<img width="479" alt="27" src="https://user-images.githubusercontent.com/62318676/78903064-d8475480-7aa4-11ea-87e3-c87bbfa66eae.PNG">
