@@ -124,25 +124,33 @@ Aplikasi ini menggunakan MatDialog untuk menambahkan data baru. Tampilan dialog 
 
 
 Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
+
 <img width="528" alt="21" src="https://user-images.githubusercontent.com/62318676/78903076-db424500-7aa4-11ea-9795-e4bc7cb79dca.PNG">
 
 
 Membuat Component baru untuk membuat desain dialog seperti berikut:
+
 <img width="425" alt="22" src="https://user-images.githubusercontent.com/62318676/78903079-dbdadb80-7aa4-11ea-9bf4-f029b31ae302.PNG">
 
 
 Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah:
+
 <img width="528" alt="23" src="https://user-images.githubusercontent.com/62318676/78903082-dd0c0880-7aa4-11ea-86c6-a63502de8f4c.PNG">
 
 Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts.
+
 <img width="467" alt="24" src="https://user-images.githubusercontent.com/62318676/78903088-dd0c0880-7aa4-11ea-8209-16a9ee668f28.PNG">
 
 Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut:
+
 <img width="335" alt="25" src="https://user-images.githubusercontent.com/62318676/78903054-d4b3cd80-7aa4-11ea-9a49-07362c5298cc.PNG">
+
 <img width="556" alt="25b" src="https://user-images.githubusercontent.com/62318676/78903059-d67d9100-7aa4-11ea-945c-b4d67f51380e.PNG">
 
 Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
+
 <img width="537" alt="26" src="https://user-images.githubusercontent.com/62318676/78903061-d7162780-7aa4-11ea-9c6e-c01bb72c053a.PNG">
 
 Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar:
+
 <img width="479" alt="27" src="https://user-images.githubusercontent.com/62318676/78903064-d8475480-7aa4-11ea-87e3-c87bbfa66eae.PNG">
