@@ -154,3 +154,27 @@ Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada 
 Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar:
 
 <img width="479" alt="27" src="https://user-images.githubusercontent.com/62318676/78903064-d8475480-7aa4-11ea-87e3-c87bbfa66eae.PNG">
+
+
+***
+Dialog Detail Alamat
+
+<img width="960" alt="28" src="https://user-images.githubusercontent.com/62318676/78905211-d6cb5b80-7aa7-11ea-8713-05daa748488c.PNG">
+
+Komponen baru dengan menuliskan perintah berikut ini pada terminal.
+
+<img width="414" alt="29" src="https://user-images.githubusercontent.com/62318676/78905304-fa8ea180-7aa7-11ea-9b80-ca76c7581d09.PNG">
+
+Tambahkan kode HTML berikut ini pada detail-alamat.component.html:
+
+<img width="419" alt="30" src="https://user-images.githubusercontent.com/62318676/78905382-172ad980-7aa8-11ea-8c63-cc70d1ca981f.PNG">
+
+Komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts.Tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog.
+
+<img width="502" alt="31" src="https://user-images.githubusercontent.com/62318676/78905458-388bc580-7aa8-11ea-9af5-3d063e0940ec.PNG">
+
+Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
+
+<img width="477" alt="32" src="https://user-images.githubusercontent.com/62318676/78905462-3a558900-7aa8-11ea-8b23-3e87a30279cd.PNG">
+
+
