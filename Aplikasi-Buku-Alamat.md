@@ -1,3 +1,10 @@
+
+***
+Membuat Project Baru Angular Buku-Alamat
+
+***
+
+
 Membuat project baru Angular dilakukan menggunakan command line (cmd) NodeJs. Jika menggunakan Windows perintahnya berikut:
 * ng new buku-alamat
 
@@ -22,6 +29,7 @@ Memasukkan modul komponen Material Desain kedalam modul app.module.ts. Buka file
 <img width="529" alt="09" src="https://user-images.githubusercontent.com/62318676/78869508-e67a7e00-7a6e-11ea-9e7d-b42ce09043de.PNG">
 
 Memasukkan komponen desain pada app.component.html :
+
 <img width="331" alt="10" src="https://user-images.githubusercontent.com/62318676/78869509-e7abab00-7a6e-11ea-976a-5e1d4f50c9ff.PNG">
 
  
@@ -29,9 +37,11 @@ Memasukkan komponen desain pada app.component.html :
 ***
 
 Kemudian buka cmd baru, lalu masuk ke dalam folder yang sudah kita buat tadi dengan menuliskan perintah cd alamat-buku , Setelah terminal masuk kedalam folder aplikasi Angular tulislah perintah ng serve seperti pada gambar berikut:
+
 ![04](https://user-images.githubusercontent.com/62318676/78795247-fcd8f900-79de-11ea-9de8-71e7387353b9.png)
 
 Setelah terminal masuk kedalam folder aplikasi Angular tulislah perintah ng serve seperti pada gambar berikut:
+
 ![05](https://user-images.githubusercontent.com/62318676/78796844-17ac6d00-79e1-11ea-98b9-59c48a44c38f.png)
  
 Berikut outputnya :
@@ -56,3 +66,19 @@ Material desain dapat diakses melalui http://material.angular.io. Untuk menginte
 MD memberikan 4 pilihan tema yang dapat kita pilih. Selain pilihan tema, MD juga menyediakan pilihan untuk memasukkan library untuk animasi.
 
 <img width="341" alt="08" src="https://user-images.githubusercontent.com/62318676/78869506-e5e1e780-7a6e-11ea-95b4-04f9627615a7.PNG">
+
+***
+Membuat Toolbar
+
+Tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk membuatnya ikuti langkah berikut:
+
+* Tambahkan CSS pada file app.component.css dengan kode berikut ini:
+
+<img width="523" alt="11" src="https://user-images.githubusercontent.com/62318676/78873117-871f6c80-7a74-11ea-8265-385a0afe81c7.PNG">
+
+* Tambahkan modul komponen Button pada app.module.ts
+<img width="425" alt="12" src="https://user-images.githubusercontent.com/62318676/78873118-88509980-7a74-11ea-8602-b2709817abb7.PNG">
+
+* Tambahkan button pada app.component.html didalam Toolbar
+<img width="385" alt="13" src="https://user-images.githubusercontent.com/62318676/78873124-88e93000-7a74-11ea-83d8-35c3d44a6ce8.PNG">
+
