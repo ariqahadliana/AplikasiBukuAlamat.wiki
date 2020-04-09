@@ -34,3 +34,8 @@ Kemudian, memasang template untuk mengintegrasikan MD kedalam project Angular tu
 kemudian pilih sesuai dengan yang kita inginkan
 ![06](https://user-images.githubusercontent.com/62318676/78795254-006c8000-79df-11ea-9742-6bd4a3ef058d.png)
 ***
+
+**Memasang Template**
+Material desain dapat diakses melalui http://material.angular.io. Untuk mengintegrasikan MD kedalam project Angular tulis perintah berikut ini:
+
+ng add @angular/material
