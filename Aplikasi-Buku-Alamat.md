@@ -91,7 +91,7 @@ Tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk memb
 * Tambahkan button pada app.component.html didalam Toolbar
 <img width="385" alt="13" src="https://user-images.githubusercontent.com/62318676/78873124-88e93000-7a74-11ea-83d8-35c3d44a6ce8.PNG">
 
-** Membuat Card Daftar Alamat**
+**Membuat Card Daftar Alamat**
 * Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
 <img width="404" alt="14" src="https://user-images.githubusercontent.com/62318676/78901114-10996380-7aa2-11ea-9d08-c03ed1941bcc.PNG">
 
@@ -105,7 +105,7 @@ Tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk memb
 ***
 
 **Membuat List Menu**
-<img width="874" alt="17" src="https://user-images.githubusercontent.com/62318676/78901394-7980db80-7aa2-11ea-887b-29ad17ba05ef.PNG">
+<img width="874" alt="17" src="https://user-images.githubusercontent.com/62318676/78901569-b4830f00-7aa2-11ea-98e6-9cbc905882d5.PNG">
 
 
 * Pada app.module.ts :
@@ -113,3 +113,30 @@ Tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk memb
 
 * Pada app.component.html:
 <img width="470" alt="19" src="https://user-images.githubusercontent.com/62318676/78901404-7c7bcc00-7aa2-11ea-8819-cc5b547aea77.PNG">
+
+
+***
+Dialog Penambahan Alamat
+
+<img width="948" alt="20" src="https://user-images.githubusercontent.com/62318676/78903069-d9788180-7aa4-11ea-96d2-02647805367c.PNG">
+
+Aplikasi ini menggunakan MatDialog untuk menambahkan data baru. Tampilan dialog yang akan kita buat adalah seperti pada gambar berikut:
+
+<img width="528" alt="21" src="https://user-images.githubusercontent.com/62318676/78903076-db424500-7aa4-11ea-9795-e4bc7cb79dca.PNG">
+
+
+Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
+<img width="425" alt="22" src="https://user-images.githubusercontent.com/62318676/78903079-dbdadb80-7aa4-11ea-9bf4-f029b31ae302.PNG">
+
+Membuat Component baru untuk membuat desain dialog seperti berikut:
+<img width="528" alt="23" src="https://user-images.githubusercontent.com/62318676/78903082-dd0c0880-7aa4-11ea-86c6-a63502de8f4c.PNG">
+
+Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah:
+
+
+Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts.
+<img width="467" alt="24" src="https://user-images.githubusercontent.com/62318676/78903088-dd0c0880-7aa4-11ea-8209-16a9ee668f28.PNG">
+
+Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut:
+Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
+Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar
