@@ -122,17 +122,17 @@ Dialog Penambahan Alamat
 
 Aplikasi ini menggunakan MatDialog untuk menambahkan data baru. Tampilan dialog yang akan kita buat adalah seperti pada gambar berikut:
 
+
+Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
 <img width="528" alt="21" src="https://user-images.githubusercontent.com/62318676/78903076-db424500-7aa4-11ea-9795-e4bc7cb79dca.PNG">
 
 
-Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
+Membuat Component baru untuk membuat desain dialog seperti berikut:
 <img width="425" alt="22" src="https://user-images.githubusercontent.com/62318676/78903079-dbdadb80-7aa4-11ea-9bf4-f029b31ae302.PNG">
 
-Membuat Component baru untuk membuat desain dialog seperti berikut:
-<img width="528" alt="23" src="https://user-images.githubusercontent.com/62318676/78903082-dd0c0880-7aa4-11ea-86c6-a63502de8f4c.PNG">
 
 Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah:
-
+<img width="528" alt="23" src="https://user-images.githubusercontent.com/62318676/78903082-dd0c0880-7aa4-11ea-86c6-a63502de8f4c.PNG">
 
 Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts.
 <img width="467" alt="24" src="https://user-images.githubusercontent.com/62318676/78903088-dd0c0880-7aa4-11ea-8209-16a9ee668f28.PNG">
