@@ -178,3 +178,26 @@ Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
 <img width="477" alt="32" src="https://user-images.githubusercontent.com/62318676/78905462-3a558900-7aa8-11ea-8b23-3e87a30279cd.PNG">
 
 
+***
+
+Membuat Dialog Konfirmasi Hapus Data
+
+<img width="960" alt="33" src="https://user-images.githubusercontent.com/62318676/78906242-4b52ca00-7aa9-11ea-8d28-a6790c5fe9f6.PNG">
+
+Membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular.
+
+<img width="449" alt="serve" src="https://user-images.githubusercontent.com/62318676/78906301-6291b780-7aa9-11ea-91ad-2de6d27f8f77.PNG">
+
+Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
+
+
+<img width="563" alt="34" src="https://user-images.githubusercontent.com/62318676/78906410-7fc68600-7aa9-11ea-8bab-4a157bee2fe4.PNG">
+
+Menambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html
+
+<img width="549" alt="35" src="https://user-images.githubusercontent.com/62318676/78906414-80f7b300-7aa9-11ea-81d3-24183abdeaf7.PNG">
+
+Menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!.
+
+<img width="492" alt="36" src="https://user-images.githubusercontent.com/62318676/78906418-81904980-7aa9-11ea-8a26-fc43b1358efd.PNG">
+
