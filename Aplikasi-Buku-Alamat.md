@@ -68,6 +68,15 @@ MD memberikan 4 pilihan tema yang dapat kita pilih. Selain pilihan tema, MD juga
 <img width="341" alt="08" src="https://user-images.githubusercontent.com/62318676/78869506-e5e1e780-7a6e-11ea-95b4-04f9627615a7.PNG">
 
 ***
+
+Membuat Desain UI
+
+Desain User Interface (UI) yang akan kita buat adalah seperti pada gambar berikut:
+
+<img width="960" alt="ui" src="https://user-images.githubusercontent.com/62318676/78900714-6f121200-7aa1-11ea-9b14-a0b9331e56d1.PNG">
+
+***
+
 Membuat Toolbar
 
 Tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk membuatnya ikuti langkah berikut:
@@ -82,3 +91,25 @@ Tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk memb
 * Tambahkan button pada app.component.html didalam Toolbar
 <img width="385" alt="13" src="https://user-images.githubusercontent.com/62318676/78873124-88e93000-7a74-11ea-83d8-35c3d44a6ce8.PNG">
 
+** Membuat Card Daftar Alamat**
+* Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
+<img width="404" alt="14" src="https://user-images.githubusercontent.com/62318676/78901114-10996380-7aa2-11ea-9d08-c03ed1941bcc.PNG">
+
+* Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets.
+<img width="447" alt="15" src="https://user-images.githubusercontent.com/62318676/78901119-11ca9080-7aa2-11ea-85e2-2c0049269498.PNG">
+
+* Menambahkan CSS pada app.component.css.
+<img width="500" alt="16" src="https://user-images.githubusercontent.com/62318676/78901121-142cea80-7aa2-11ea-9e22-02fd1502d319.PNG">
+
+
+***
+
+**Membuat List Menu**
+<img width="874" alt="17" src="https://user-images.githubusercontent.com/62318676/78901394-7980db80-7aa2-11ea-887b-29ad17ba05ef.PNG">
+
+
+* Pada app.module.ts :
+<img width="384" alt="18" src="https://user-images.githubusercontent.com/62318676/78901402-7be33580-7aa2-11ea-957a-ce5eec8ac09b.PNG">
+
+* Pada app.component.html:
+<img width="470" alt="19" src="https://user-images.githubusercontent.com/62318676/78901404-7c7bcc00-7aa2-11ea-8819-cc5b547aea77.PNG">
