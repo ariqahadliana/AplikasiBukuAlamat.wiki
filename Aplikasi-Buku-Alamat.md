@@ -216,22 +216,27 @@ Pastikan isinya seperti gambar di bawah:
 * Mengatur Koneksi HTTP Angular
 Pertama, kita perlu untuk memasang modul HTTP pada app.module.ts seperti tampak pada kode berikut:
 
-<img width="521" alt="38" src="https://user-images.githubusercontent.com/62318676/78992280-12782b00-7b65-11ea-83db-6892843957d9.PNG">
+<img width="539" alt="40" src="https://user-images.githubusercontent.com/62318676/78992288-14da8500-7b65-11ea-91dd-57e38354c782.PNG">
 
 Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal.
 
-<img width="529" alt="39" src="https://user-images.githubusercontent.com/62318676/78992286-1441ee80-7b65-11ea-89e2-d9b00fa24f9b.PNG">
+<img width="355" alt="41" src="https://user-images.githubusercontent.com/62318676/78992292-160bb200-7b65-11ea-8a72-dee165c1bf19.PNG">
 
 Tuliskan kode berikut ini pada file api.service.ts.
 
-<img width="539" alt="40" src="https://user-images.githubusercontent.com/62318676/78992288-14da8500-7b65-11ea-91dd-57e38354c782.PNG">
+
+<img width="452" alt="42" src="https://user-images.githubusercontent.com/62318676/78992276-1146fe00-7b65-11ea-91ae-74dd1b20be51.PNG">
 
 Membuat fungsi pada api.service.ts. Perhatikan kode berikut:
 
-<img width="355" alt="41" src="https://user-images.githubusercontent.com/62318676/78992292-160bb200-7b65-11ea-8a72-dee165c1bf19.PNG">
+<img width="478" alt="43" src="https://user-images.githubusercontent.com/62318676/78994137-92a08f80-7b69-11ea-91f9-a9130cd9666d.PNG">
 
 Memanggil data pada server melalui komponen app.component.ts. Tambahkan kode berikut ini pada file app.component.ts.
 
-<img width="452" alt="42" src="https://user-images.githubusercontent.com/62318676/78992276-1146fe00-7b65-11ea-91ae-74dd1b20be51.PNG">
+<img width="501" alt="44" src="https://user-images.githubusercontent.com/62318676/78994139-946a5300-7b69-11ea-982a-a5e6cc29da36.PNG">
+
+Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut:
+
+![45](https://user-images.githubusercontent.com/62318676/78994148-98967080-7b69-11ea-9ce6-bb8f5796a35f.jpg)
 
 
