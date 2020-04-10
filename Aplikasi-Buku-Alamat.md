@@ -201,3 +201,36 @@ Menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untu
 
 <img width="492" alt="36" src="https://user-images.githubusercontent.com/62318676/78906418-81904980-7aa9-11ea-8a26-fc43b1358efd.PNG">
 
+
+***
+Membuat API menggunakan Codeigniter
+* Instalasi Codeigniter
+Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api.
+
+<img width="521" alt="38" src="https://user-images.githubusercontent.com/62318676/78992067-a4336880-7b64-11ea-8003-3504b16fa3fb.PNG">
+
+Pastikan isinya seperti gambar di bawah:
+
+<img width="529" alt="39" src="https://user-images.githubusercontent.com/62318676/78992072-a5fd2c00-7b64-11ea-925b-ec43407ee97d.PNG">
+
+* Mengatur Koneksi HTTP Angular
+Pertama, kita perlu untuk memasang modul HTTP pada app.module.ts seperti tampak pada kode berikut:
+
+<img width="521" alt="38" src="https://user-images.githubusercontent.com/62318676/78992280-12782b00-7b65-11ea-83db-6892843957d9.PNG">
+
+Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal.
+
+<img width="529" alt="39" src="https://user-images.githubusercontent.com/62318676/78992286-1441ee80-7b65-11ea-89e2-d9b00fa24f9b.PNG">
+
+Tuliskan kode berikut ini pada file api.service.ts.
+
+<img width="539" alt="40" src="https://user-images.githubusercontent.com/62318676/78992288-14da8500-7b65-11ea-91dd-57e38354c782.PNG">
+
+Membuat fungsi pada api.service.ts. Perhatikan kode berikut:
+
+<img width="355" alt="41" src="https://user-images.githubusercontent.com/62318676/78992292-160bb200-7b65-11ea-8a72-dee165c1bf19.PNG">
+
+Memanggil data pada server melalui komponen app.component.ts. Tambahkan kode berikut ini pada file app.component.ts.
+<img width="452" alt="42" src="https://user-images.githubusercontent.com/62318676/78992276-1146fe00-7b65-11ea-91ae-74dd1b20be51.PNG">
+
+
