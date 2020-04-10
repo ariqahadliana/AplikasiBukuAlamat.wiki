@@ -231,6 +231,7 @@ Membuat fungsi pada api.service.ts. Perhatikan kode berikut:
 <img width="355" alt="41" src="https://user-images.githubusercontent.com/62318676/78992292-160bb200-7b65-11ea-8a72-dee165c1bf19.PNG">
 
 Memanggil data pada server melalui komponen app.component.ts. Tambahkan kode berikut ini pada file app.component.ts.
+
 <img width="452" alt="42" src="https://user-images.githubusercontent.com/62318676/78992276-1146fe00-7b65-11ea-91ae-74dd1b20be51.PNG">
 
 
