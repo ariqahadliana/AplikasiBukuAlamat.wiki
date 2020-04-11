@@ -281,6 +281,12 @@ Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh AP
 
 ![56](https://user-images.githubusercontent.com/62318676/79032770-468a3500-7bd3-11ea-88c9-9ebad5482030.png)
 
+Update file app.component.html sehingga seperti pada kode berikut:
 
+<img width="520" alt="57" src="https://user-images.githubusercontent.com/62318676/79032875-fd86b080-7bd3-11ea-9485-6bfcd02f5f12.PNG">
+
+Melakukan penambahan data pada server, maka secara otomatis data akan tampil pada list yang sudah dibuat.
+
+<img width="960" alt="ui" src="https://user-images.githubusercontent.com/62318676/79032894-1db66f80-7bd4-11ea-8fb6-a6b1b30b93e2.PNG">
 
 
