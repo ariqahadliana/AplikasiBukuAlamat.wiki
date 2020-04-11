@@ -1,7 +1,5 @@
 
 ***
-
-***
 Membuat Project Baru Angular Buku-Alamat
 
 ***
@@ -290,3 +288,27 @@ Melakukan penambahan data pada server, maka secara otomatis data akan tampil pad
 <img width="960" alt="ui" src="https://user-images.githubusercontent.com/62318676/79032894-1db66f80-7bd4-11ea-8fb6-a6b1b30b93e2.PNG">
 
 
+***
+Menambahkan Data Baru
+
+Pertama, buka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini:
+
+<img width="462" alt="46" src="https://user-images.githubusercontent.com/62318676/79033186-40e21e80-7bd6-11ea-9f6a-a1bf59278135.PNG">
+
+Kedua, buka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode berikut:
+
+<img width="428" alt="47" src="https://user-images.githubusercontent.com/62318676/79033188-42134b80-7bd6-11ea-91ef-555445ed245e.PNG">
+
+Ketiga, buka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti berikut ini:
+
+<img width="501" alt="48a" src="https://user-images.githubusercontent.com/62318676/79033189-43dd0f00-7bd6-11ea-838f-cb2d1030b17f.PNG">
+
+<img width="555" alt="48b" src="https://user-images.githubusercontent.com/62318676/79033190-4475a580-7bd6-11ea-8df9-0090960f2fc7.PNG">
+
+Keempat, tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaikan kode dengan tambahan berikut:
+
+<img width="460" alt="49" src="https://user-images.githubusercontent.com/62318676/79033215-a0402e80-7bd6-11ea-9cde-2c83bb3f187e.PNG">
+
+Membuat List Daftar Alamat Otomatis Diperbarui
+
+<img width="500" alt="50" src="https://user-images.githubusercontent.com/62318676/79033216-a0d8c500-7bd6-11ea-8243-acb9add49ae4.PNG">
