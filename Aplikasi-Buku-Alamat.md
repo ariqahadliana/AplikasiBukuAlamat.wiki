@@ -353,3 +353,29 @@ Ketiga, sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini:
 Sesuaikan kode pada app.component.ts menjadi seperti berikut ini:
 
 <img width="480" alt="17 4" src="https://user-images.githubusercontent.com/62318676/79033352-c87c5d00-7bd7-11ea-85b6-28e243dbd1f0.PNG">
+
+***
+Menghapus Data
+
+melakukan modifikasi pada app.component.ts. Sesuaikan kode sehigga menjadi seperti berikut:
+
+<img width="483" alt="18 1" src="https://user-images.githubusercontent.com/62318676/79033434-83a4f600-7bd8-11ea-844f-42df7d995cef.PNG">
+
+Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
+
+<img width="542" alt="18 2" src="https://user-images.githubusercontent.com/62318676/79033435-856eb980-7bd8-11ea-9d75-ca1df0c7e52d.PNG">
+
+***
+Mendistribusikan Aplikasi ke Website
+
+Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini:
+
+<img width="303" alt="19 2" src="https://user-images.githubusercontent.com/62318676/79033533-19408580-7bd9-11ea-958a-fabd8e355951.PNG">
+
+Perintah tersebut akan menciptakan folder dist pada proyek Angular.
+
+<img width="532" alt="19 1" src="https://user-images.githubusercontent.com/62318676/79033513-fd3ce400-7bd8-11ea-989d-641808c98067.PNG
+
+
+***
+
