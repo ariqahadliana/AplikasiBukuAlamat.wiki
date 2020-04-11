@@ -332,3 +332,24 @@ Ketiga, buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti 
 Keempat, buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini:
 
 <img width="516" alt="16 4" src="https://user-images.githubusercontent.com/62318676/79033265-1b094980-7bd7-11ea-87c2-2e53e0aea0d8.PNG">
+
+***
+ Memperbarui Data
+
+Pertama, buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
+
+<img width="514" alt="17 1" src="https://user-images.githubusercontent.com/62318676/79033353-c9ad8a00-7bd7-11ea-83bb-00c24130937e.PNG">
+
+Kedua, sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut:
+
+<img width="527" alt="17 2" src="https://user-images.githubusercontent.com/62318676/79033355-cadeb700-7bd7-11ea-8b95-3e9b6217fbc5.PNG">
+
+Ketiga, sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini:
+
+<img width="554" alt="17 3 1" src="https://user-images.githubusercontent.com/62318676/79033357-cb774d80-7bd7-11ea-8fdc-5bd1b26bb4bd.PNG">
+
+<img width="459" alt="17 3 2" src="https://user-images.githubusercontent.com/62318676/79033358-cc0fe400-7bd7-11ea-9637-f10a51a0be2e.PNG">
+
+Sesuaikan kode pada app.component.ts menjadi seperti berikut ini:
+
+<img width="480" alt="17 4" src="https://user-images.githubusercontent.com/62318676/79033352-c87c5d00-7bd7-11ea-85b6-28e243dbd1f0.PNG">
