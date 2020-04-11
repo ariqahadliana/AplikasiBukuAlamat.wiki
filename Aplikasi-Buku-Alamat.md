@@ -312,3 +312,23 @@ Keempat, tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaik
 Membuat List Daftar Alamat Otomatis Diperbarui
 
 <img width="500" alt="50" src="https://user-images.githubusercontent.com/62318676/79033216-a0d8c500-7bd6-11ea-8243-acb9add49ae4.PNG">
+
+***
+
+Menampilkan Data
+
+Pertama, sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
+
+<img width="528" alt="16 1" src="https://user-images.githubusercontent.com/62318676/79033260-16dd2c00-7bd7-11ea-8e27-2134defdfaed.PNG">
+
+Kedua, buka file app.component.ts dan sesuaikan kode dengan kode berikut:
+
+<img width="545" alt="16 2" src="https://user-images.githubusercontent.com/62318676/79033262-18a6ef80-7bd7-11ea-8cef-21661cd30d8b.PNG">
+
+Ketiga, buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut:
+
+<img width="534" alt="16 3" src="https://user-images.githubusercontent.com/62318676/79033264-19d81c80-7bd7-11ea-902b-88213368a741.PNG">
+
+Keempat, buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini:
+
+<img width="516" alt="16 4" src="https://user-images.githubusercontent.com/62318676/79033265-1b094980-7bd7-11ea-87c2-2e53e0aea0d8.PNG">
