@@ -1,5 +1,7 @@
 
 ***
+
+***
 Membuat Project Baru Angular Buku-Alamat
 
 ***
@@ -238,5 +240,47 @@ Memanggil data pada server melalui komponen app.component.ts. Tambahkan kode ber
 Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut:
 
 ![45](https://user-images.githubusercontent.com/62318676/78994148-98967080-7b69-11ea-9ce6-bb8f5796a35f.jpg)
+
+***
+Menampilkan Data Server
+
+Menyediakan Data pada API
+
+Pertama, Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat.
+
+![php](https://user-images.githubusercontent.com/62318676/79032539-8f40ee80-7bd1-11ea-9622-3a7251a254d4.png)
+
+Membuat data sample dengan mengeksekusi kode sql berikut ini:
+
+ INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
+
+Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
+
+<img width="447" alt="51" src="https://user-images.githubusercontent.com/62318676/79032642-476e9700-7bd2-11ea-8ac9-637a86eae269.PNG">
+
+Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
+
+<img width="456" alt="52a" src="https://user-images.githubusercontent.com/62318676/79032645-489fc400-7bd2-11ea-9e8f-d4e48a1be46a.PNG">
+
+<img width="494" alt="52b" src="https://user-images.githubusercontent.com/62318676/79032646-49d0f100-7bd2-11ea-8867-51d35f6ed730.PNG">
+
+***
+Menampilkan Data pada Aplikasi Angular
+
+Pertama, update file api.service.ts sehingga menjadi seperti kode berikut:
+
+<img width="545" alt="53" src="https://user-images.githubusercontent.com/62318676/79032712-da0f3600-7bd2-11ea-9be7-f3977233e6d3.PNG">
+
+kedua, Update file app.component.ts.
+
+<img width="512" alt="54" src="https://user-images.githubusercontent.com/62318676/79032713-db406300-7bd2-11ea-89f1-e34c14b076dc.PNG">
+
+Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tesedia dengan memeriksa Network pada Browser.
+
+![55](https://user-images.githubusercontent.com/62318676/79032758-33776500-7bd3-11ea-8745-64afececf869.png)
+
+![56](https://user-images.githubusercontent.com/62318676/79032770-468a3500-7bd3-11ea-88c9-9ebad5482030.png)
+
+
 
 
