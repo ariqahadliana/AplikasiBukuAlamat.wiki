@@ -374,8 +374,7 @@ Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pa
 
 Perintah tersebut akan menciptakan folder dist pada proyek Angular.
 
-<img width="532" alt="19 1" src="https://user-images.githubusercontent.com/62318676/79033513-fd3ce400-7bd8-11ea-989d-641808c98067.PNG
-
+<img width="532" alt="19 1" src="https://user-images.githubusercontent.com/62318676/79103355-99601a00-7d96-11ea-8fab-71ca63690b1e.PNG">
 
 ***
 
