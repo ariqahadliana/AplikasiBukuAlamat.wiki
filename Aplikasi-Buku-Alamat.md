@@ -378,3 +378,8 @@ Perintah tersebut akan menciptakan folder dist pada proyek Angular.
 
 ***
 
+
+***
+Problem pada saar pengerjaan tugas :
+1. Pada saat pembuatan folder detail-alamat terjadi kesalahan sehingga harus delete folder tersebut dan ulang dari folder sebelumnya.
+2. Pada saat menampilkan Status "OK" pada Network  dan di perbaiki pada file Api.php, dan di tambah-data.componen.ts
